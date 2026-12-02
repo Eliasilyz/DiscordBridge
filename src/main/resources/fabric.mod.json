@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "discordbridge",
+  "version": "${version}",
+  "name": "Discord Bridge",
+  "description": "Chat, join/leave, death, advancement <-> Discord",
+  "environment": "*",
+  "entrypoints": { "main": ["id.my.farelhanafi.discordbridge.DiscordBridge"] },
+  "mixins": ["discordbridge.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
